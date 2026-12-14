@@ -1,7 +1,6 @@
 ---
 date: '2026-04-20'
 title: 'A Tale of Two Sonics'
-draft: true
 ---
 
 {{< gifv src="icecream.webm" poster="icecream-poster.jpg" alt="A gif of a kid's ice cream flying sideways off the cone for no reason." >}}
@@ -144,48 +143,25 @@ Because of that, when I see Amy Rose take out a whole army of Metal Sonics, it's
 
 ### The Inexplicable Degradation of Eggman
 
-TK OUTLINE
+Ivo has a clear arc across the first two films. In the first, he starts out as an eccentric government contractor and ends up being exiled to the Mushroom Planet. In the second, he returns from the Mushroom Planet and becomes a more confident and more dangerous foe. Throughout *Sonic 2* we see Ivo really grow into his own. He masterfully manipulates Knuckles and uses the fearsome power of the Master Emerald to create a giant robot and truly becomes Eggman. Even in defeat, his "Later, hater!" shows his refusal to be broken, and the post-credits scene sets his return up as the conflict in *Sonic 3*.
 
-**Thesis:** *Sonic 2* ends with Ivo at the peak of his arc: he has finally become Eggman. *Sonic 3* starts him somewhere else entirely and never explains how he got there. This pays off the "Well, we'll get there" from the post-credits section above. Keep this about character and continuity; Carrey's performance belongs in the Jim Carrey section.
+Instead, Ivo returns broken, hiding in a robot crab underwater watching soap operas and playing the bongo on his belly. What happened to his confidence? What about GUN finding mentions of Project Shadow in Ivo's files? Instead of following through on his character, they betray his very essence and sideline him in favor of some brand new bizarro alternate version of himself who happens to be his grandfather played by the same guy in old man makeup.
 
-1. **Where *Sonic 2* left him**
-   - The trajectory across the first two films: government contractor (*Sonic 1*) → exile on the mushroom planet → return as a more confident, more dangerous villain.
-   - By the end of *Sonic 2* he's the most competent and threatening he's ever been: allies with Knuckles, takes the Master Emerald, builds the giant robot.
-   - The *Sonic 2* post-credits scene implies a next step: Ivo's files contain Project Shadow, so the natural *Sonic 3* has Ivo going after Shadow himself.
+Ivo is demoted from main antagonist to comic relief. In essence, Gerald becomes Eggman and Ivo becomes Agent Stone. The film crams these nonsensical "found family" scenes between Ivo and Gerald into its limited runtime and they end up meaning nothing by the time the film ends. Nor did Ivo need a new character to play the found family role; Agent Stone filled this role perfectly well in the first 2 films. The degradation of his character robs his redemptive self-sacrifice of any emotional weight.
 
-2. **Where *Sonic 3* picks him up**
-   - TK verify: describe Ivo's state at the start of *Sonic 3* (in hiding? beaten? purposeless?) and where he is when the plot finds him.
-   - The gap: nothing on screen gets him from the end of *Sonic 2* to here. No scene shows what defeat did to him, and the shift is never treated as character development. The audience is just asked to accept it.
-   - He didn't free Shadow (1.1); Gerald did. The thing the last film set up for Ivo goes to a brand-new character.
-
-3. **Demoted to sidekick in his own franchise**
-   - Gerald takes the villain role, and Ivo becomes his grandfather's comic second (2.3–2.5).
-   - The "family" motivation (2.5) is new. TK: was Ivo's loneliness ever set up before? If it was (the Stone relationship?), the film could have built on it, but it doesn't.
-   - His face turn (2.12) and sacrifice (3.5) are meant to land as redemption, but redemption needs a fall the audience saw. Tie back to the Robotnik tax point in the Hero's Journey section, and don't repeat it.
-
-4. **Why it matters**
-   - The villain is the second most important character in a *Sonic* story. Weaken Eggman and Sonic's victories mean less.
-   - Closing beat: *Sonic 2* earned "Eggman." *Sonic 3* spends it.
+The villain is arguably the second most important character in a film. The first two films build Ivo up to be a formidable, even terrifying enemy. The third takes what the first two built and throws it out the window.
 
 ### The Inexcusable Degradation of Stone
 
-TK OUTLINE
+In *Sonic 1*, Stoone is the loyal lieutenant. His deep affection for his boss is evident in the repeated latte gag; he loves Ivo even though Ivo is too out of touch with human emotion to recognize or appreciate it.
 
-**Thesis:** Eggman's change is *inexplicable* because the story never accounts for it. Stone's is *inexcusable* because the film knows exactly who Stone is and uses that against him for cheap laughs. TK confirm this is the distinction the title is getting at.
+In *Sonic 2*, we see Stone running a coffee shop practicing making Robotnik latte art. Upon Ivo's return, he reveals that he never lost faith, and had built a secret evil lair into the coffee shop, the password to which is Ivo's latte order. His devotion may be funny, but the film never downplays his sincerity. It's silly, but it's touching.
 
-1. **Who Stone was**
-   - *Sonic 1*: the loyal, quietly competent lieutenant. The latte gag works because it's sincere: he really does care about Ivo.
-   - TK verify *Sonic 2* appearances: what Stone did while Ivo was gone, and whether the films treat his devotion as sweet or as a joke.
-   - The appeal: the straight man and the one human tether Ivo has. Fans love the relationship (TK: mention the fandom reading of it, if you want to go there).
+There is also, perhaps, some homoerotic tension between the two.
 
-2. **What *Sonic 3* does with him**
-   - TK verify specific scenes. Candidates: Gerald's arrival pushing Stone out of Ivo's life, Stone as the target of the Robotniks' jokes, and the "final livestream" farewell (3.6).
-   - The pattern to argue: his loyalty becomes the setup for humiliation instead of the source of warmth.
-   - If Ivo's whole arc is about wanting family, Stone was already that family. Gerald replacing him undercuts the film's own theme. This is the strongest point; lead with it or end on it.
+*Sonic 3* demotes Stone to a kicked puppy. His devotion to Ivo is never treated with the same level of sincerity. At best, he is the butt of a joke. At worst, he is simply abused. Ivo's treatment of him doesn't make his eventual apology meaningful, because we already spent two films getting to understand their relationship. Instead, it's simply humiliating. Every one of Stone's scenes makes me cringe, makes me ask why the Stone we've come to know would accept this sort of treatment, why he would simply allow Ivo to wallow in despair. Who is this new Agent Stone? And for Ivo's part, if he wanted family, why not turn to Stone in the first place? Replacing Stone with Gerald is a betrayal of the core theme of all three films!
 
-3. **Why "inexcusable"**
-   - This is a choice, not a continuity slip. The writers had a character with years of goodwill and spent it on gags.
-   - Closing beat: TK. Possibly mirror the Wade complaint in the Knuckles section below, since both are cases of side characters the audience loves getting left behind.
+This wasn't a continuity error that we can simply overlook. It was a narrative choice. The writers spent years building goodwill with Stone and squandered it so Jim Carrey could have more screentime.
 
 As a stalwart Stone stan, I cannot let this stand.
 
@@ -227,16 +203,11 @@ Why is this iteration of Knuckles afraid of ghosts? Knuckles doesn't afraid of a
 
 ### The Chao Garden
 
-TK OUTLINE
+In *Sonic Adventure*, the Chao Garden was a virtual pet minigame. It was Tamagotchi, but in a form-factor which was socially acceptable for boys.
 
-- **Origin:** the virtual pet minigame from *Sonic Adventure*. TK: a sentence on why fans love it.
-- **The trailer:** seeing it there made me curious what they'd do with it.
-- **What *Sonic 3* did:** turned it into a strange Japanese mascot restaurant.
-- **Why it doesn't work:**
-  - Things happen there (the Shadow briefing, 1.7, and the drone attack, 1.8), but the place itself doesn't matter. Those scenes could have happened at a Taco Bell or an abandoned warehouse and nothing would change. It's a backdrop that exists only to point at the game.
-  - It has nothing of what made the Chao Garden special (raising, caring, the pets themselves). It uses the name and not the meaning.
-  - It comes off as desperate: "HEY, YOU LIKED CHAO, REMEMBER THESE?"
-- Closing beat for the whole section: the grapes trust the audience, and the Chao Garden doesn't.
+When I saw the Chao Garden in the trailer, I was exited to see what they would do with it. Making the Chao Garden into a themed eatery, *a la* Robot Restaurant, seemed like a cute idea. The execution left much to be desired. The scenes which take place there, namely Act 1 Scenes 7-8, could have taken place in a Taco Bell or an abandoned warehouse without having to change any part of the plot. The Chao Garden served solely to set up a one-off gag of Knuckles saying "Pika Pika".
+
+Instead of being clever, funny, or cute, it comes off as the writers desperately shouting "Hey! You remember the Chao Garden? You liked that, right?" The Chao Garden was special because of the satisfaction provided by raising and caring for the Chao and collecting each unique type; *Sonic 3*'s Chao Garden is utterly unremarkable.
 
 ## Jim Carrey
 
@@ -262,4 +233,4 @@ I don't even know how to address this. I'm not aware of Eggman using nanometals 
 
 ## Revision History
 
-- TK
+- 2026-12-14: Original posting.
