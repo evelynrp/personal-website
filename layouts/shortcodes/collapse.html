@@ -1,0 +1,10 @@
+{{- /* Collapsible box styled like the theme's table of contents.
+     Usage: {{< collapse title="Summary text" open=false >}} markdown {{< /collapse >}} */ -}}
+<details class="toc"{{ if eq (.Get "open") "true" }} open{{ end }}>
+    <summary>
+        <span class="title">{{ .Get "title" | default "Details" }}</span>
+    </summary>
+    <div class="inner">
+{{ .Inner | .Page.RenderString (dict "display" "block") }}
+    </div>
+</details>

@@ -1,0 +1,14 @@
+{{- /* Looping, silent video used in place of an animated GIF.
+     Usage: {{< gifv src="clip.webm" poster="clip.jpg" alt="Description" >}}
+     src and poster are page-bundle resources (falls back to the raw path). */ -}}
+{{- $src := .Get "src" -}}
+{{- $poster := .Get "poster" -}}
+{{- with .Page.Resources.Get $src }}{{ $src = .RelPermalink }}{{ end -}}
+{{- with $poster }}{{ with $.Page.Resources.Get . }}{{ $poster = .RelPermalink }}{{ end }}{{ end -}}
+<figure>
+  <video autoplay loop muted playsinline preload="auto"
+    {{- with $poster }} poster="{{ . }}"{{ end }}
+    {{- with $.Get "alt" }} aria-label="{{ . }}" title="{{ . }}"{{ end }}>
+    <source src="{{ $src }}" type="video/webm">
+  </video>
+</figure>

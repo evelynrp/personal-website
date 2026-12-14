@@ -4,7 +4,7 @@ title: 'A Tale of Two Sonics'
 draft: true
 ---
 
-![A gif of a kid's ice cream flying sideways off the cone for no reason.](icecream.gif)
+{{< gifv src="icecream.webm" poster="icecream-poster.jpg" alt="A gif of a kid's ice cream flying sideways off the cone for no reason." >}}
 
 When I saw the first Sonic movie, it was out of morbid curiosity. Surely there was no way the studio could have salvaged what was sure to be a trainwreck, another cash-grab live action film preying on nostalgia with no meaningful substance to speak of.
 
@@ -19,6 +19,8 @@ While *Sonic 2* succeeded with powerful emotional beats via a disciplined and so
 ## Plot Structure
 
 ### Sonic 2 Scene List
+
+{{< collapse title="Expand Dong" >}}
 
 | Scene | Scene Description | Hero's Journey Stage |
 |-------|-------------------|----------------------|
@@ -51,7 +53,11 @@ While *Sonic 2* succeeded with powerful emotional beats via a disciplined and so
 | 3.6 | Epilogue: baseball game in Green Hills; Knuckles discovers ice cream; Tom tells Sonic he's "their kid" | **The Ordinary World Transformed** (the hero's world is richer than before; the journey has created belonging) |
 | 3.7 | Post-credits: GUN discovers a file labeled "Project Shadow" — a secret research facility | **The Call to a New Adventure** (the elixir contains a new seed of danger; the cycle begins again) |
 
+{{< /collapse >}}
+
 ### Sonic 3 Scene List
+
+{{< collapse title="Expand Dong" >}}
 
 | Scene | Scene Description | Hero's Journey Stage |
 |-------|-------------------|----------------------|
@@ -86,6 +92,8 @@ While *Sonic 2* succeeded with powerful emotional beats via a disciplined and so
 | 3.7 | Epilogue: the tubing race rematch — Team Sonic complete, joyful, together | **The Ordinary World Transformed** (the opening race echoes here, but now Shadow's absence/presence hangs in the air; the world is richer and more whole) |
 | 3.8 | Post-credits: a shadowy figure in a Sonic-like suit confronts Sonic; someone new has arrived | **The Call to a New Adventure** (the cycle begins again; a new unknown hedgehog signals the next threshold) |
 
+{{< /collapse >}}
+
 #### Dragon Balls
 
 *Sonic* and *Dragon Ball* are frequently compared, with good reason. In *Dragon Ball*, there are seven magical Dragon Balls which, when brought together, summon the mystical Eternal Dragon Shenron who is capable of granting and wish; once the wish is made, the Dragon disappears and the Dragon Balls are scattered across the earth and must be gathered again. Also, Goku has a super form in which his hair turns yellow and his power level skyrockets.
@@ -100,67 +108,27 @@ The Sonic films do nothing of the sort, or at least not yet. Despite Sonic's pro
 
 ### The Hero's Journey, Ambition, Restraint
 
-TK OUTLINE
+The hero's journey is so talked about these days that it hardly needs an explanation. Suffice it to say that *Sonic 2* is an excellent example of a hero's journey. The film is Sonic's: we follow Sonic's point of view, and experience his journey as he crosses the threshhold into adventure, confronts hardship, achieves victory, and returns home changed. Tails, Knuckles, and Eggman have their own character arcs, but they do not conflict with or overshadow Sonic's. They are harmoniously intertwined, acting as parallels or foils to enhance Sonic's jouney without becoming mere set dressing.
 
-**Thesis:** *Sonic 2* tells one Hero's Journey and folds every other character into it. *Sonic 3* tries to tell two full journeys, Sonic's and Shadow's, plus a third for Ivo, in a shorter runtime (TK verify: ~122 min vs. ~110 min), so none of them gets room to breathe. The lesson *Sonic 2* teaches its hero, that power is worth more when you choose not to use it, applies to the film too.
+We need hardly look further than the film's structure to prove my point here. Aside from a couple of brief diversions, namely the cold open and the Hawaii scenes, the film stays with Sonic. The narrative is tight, focused, and effective. Listing out every scene, as I have done above, reveals the film's impeccable pacing. Each scene corresponds to roughly one stage on the hero's journey. Little space is wasted, nor is space over-utilized, cramming too many disparate elements into limited screentime.
 
-1. **Sonic 2: one journey, one owner per stage**
-   - The villain cold open is short (1.1–1.2) and does a job: it starts the threat and sets up Eggman as a mirror of the stranded hero. Then the camera stays on Sonic.
-   - Sonic's arc is a clean line through the table:
-     - Flaw: irresponsible power (1.3)
-     - Lesson planted: Tom's "that moment chooses you" (1.4)
-     - Ordinary world shattered (1.7)
-     - Trials (2.1–2.3)
-     - Ordeal and revelation with Knuckles (2.4–2.5)
-     - Nadir (2.9)
-     - Death and resurrection (2.10)
-     - Lesson applied (3.1)
-     - Apotheosis (3.3)
-     - Self-mastery (3.4)
-     - Belonging (3.6)
-   - Each stage maps to roughly one scene. The table almost never needs a slash.
-   - Supporting arcs are absorbed into Sonic's, not run in parallel:
-     - Tails: Sonic gets to *be* the mentor for the first time (2.2). His arc *is* Sonic's growth.
-     - Knuckles: the dark mirror (shared orphanhood, 2.5) is redeemed by *Sonic's* choice to save him (2.10). Knuckles doesn't need his own flashbacks; Sonic's journey resolves his.
-     - Eggman: a pure obstacle. He gets laughs but no competing arc. His betrayal of Knuckles (2.9) exists to push the hero's story forward.
-   - Honest concession: the Hawaii wedding detour (2.6–2.7) is the one real diversion, and it's the pacing issue mentioned in the intro. Even so, it's the human cast's moment, and it's over in two scenes.
+Tails's arc is one of learning and growth. Despite being a genius inventor, he knows little of friendship or bravery. Throughout the film, he and Sonic learn to trust, protect, and care for each other. In the first *Sonic* film, Sonic was a lonely alien away from home, and Tom taught him how to be part of a family. This time, Sonic becomes the mentor. Not only is this a satisfying nod to the first film, as we see Sonic come full circle and truly complete his first journey, but it becomes an integral part of *Sonic 2*'s emotional engine. Tails's growth *is* Sonic's growth.
 
-2. **Sonic 3: two journeys fighting for one runtime**
-   - Shadow's journey needs its own full set of stages:
-     - Ordinary world (2.1)
-     - Wound (2.11)
-     - Mentor's betrayal (2.12)
-     - Resurrection (3.3)
-     - Sacrifice (3.5)
-   - Sonic's journey needs its own as well:
-     - Ordinary world (1.2)
-     - Mentor (1.3)
-     - Call (1.4)
-     - Threshold (1.5)
-     - Nadir (2.9)
-     - Dark night (2.10)
-     - Choice (3.2)
-     - Return (3.6)
-   - The strain shows in the table itself: stacked labels ("Crossing the Threshold / Meeting the Shadow"), the threshold crossed twice (1.5, 1.8), and Ordeal → Supreme Ordeal → Dark Night packed into three back-to-back scenes (2.8–2.10).
-   - Shadow's arc is told mostly through two flashback inserts (2.1, 2.11). His present-day turn from vengeance to grief happens in one conversation (3.3). The film skips the gradual change it says it's showing.
-   - Sonic's darkest moment gets interrupted. Tom falls (2.9) and Sonic goes Golden (2.10), and then the film cuts to Shadow's flashback (2.11) and Ivo's realization (2.12) before we see what grief does to Sonic. He's out of the dark by 3.2. Compare *Sonic 2*, where the nadir (2.9) leads straight into the resurrection (2.10).
-   - The mirror structure is the film's best idea: Maria's speech parallels Tom's, and "you made the same choice I did" (3.1). But a mirror only works if both sides have been fully built, and neither one has been here.
+Knuckles, likewise, mirrors Sonic, but darkly. Both share the same childhood trauma, but they have responded to it differently. Knuckles's pain is Sonic's pain, and we see it with fresh eyes. Sonic's constant jokes, heroic ambitions, and new family make it easy to forget how much he has lost; Knuckles shows us his pain clearly. But crucially to the present essay, the story remains Sonic's. Knuckles is not redeemed by anything he does, but rather by what Sonic does. It is Sonic's choice to save Knuckles and to extend a hand in friendship that completes Knuckles's arc and gives him the opportunity to begin healing as Sonic has. And we didn't need to spend half to movie in flashbacks to achieve that!
 
-3. **The Robotnik tax**
-   - TK count: scenes where a Robotnik drives the action (roughly 1.8–1.10, 2.2–2.5, 2.8, 2.12, 3.4–3.6), about a third of the film.
-   - Ivo gets a *third* journey: villain → "family" bonding with Gerald → horrified realization → redemptive sacrifice. That's a whole arc competing with the two hedgehogs.
-   - Gerald adds another "family" thread on top of Sonic/Tom and Shadow/Maria. Three parallel family stories make each one thinner.
-   - Point ahead to the Dancing and Jim Carrey sections so this argument isn't repeated there: the "quality day" montage (2.5) and the mantis fight are the clearest cases of runtime spent with no arc payoff.
-   - Contrast: *Sonic 2*'s Eggman is just as funny, but every one of his scenes moves *Sonic's* plot forward.
+Nor does Robotnik need to detract from Sonic's journey to complete his arc. His arc is quite simple, yet quite powerful. He starts the film seemingly broken, alone and insane on the Mushroom Planet, but quickly reveals that his intelligencce and tenacity remain intact. We may wonder if his hardships have taught him the values of cooperation and friendship, but his treatment of Stone and ultimate betrayal of Knuckles quickly snuff that hope out. And, in the end, he becomes the true Eggman in a giant Eggbot. Even in defeat, he remains quick-witted and confident. What a lovely villain. He's interesting, funny, even a little scary, and he never tries to squander screentime on long sequences that have nothing to do with the story.
 
-4. **Restraint as a narrative virtue**
-   - *Sonic 2*'s climax is about restraint: Sonic gives up Super form on purpose (3.4). The film shows the same discipline in how it handles Shadow, holding him back for a post-credits tease (3.7) instead of cramming him in.
-   - *Sonic 3* is the opposite. It uses every resource it has all at once (Shadow, Gerald, the ARK, the Master Emerald, Golden Sonic, two Robotniks), much like Sonic breaking his Emerald promise (2.6 → 2.10; tie back to the Dragon Balls section).
-   - What restraint could have looked like (pick one; don't list them all):
-     - Make it Shadow's film, with Sonic as the foil.
-     - Cut Gerald, and let Ivo be the one who frees Shadow.
-     - Keep Shadow's present-day arc on screen instead of in flashback.
-   - Closing beat: *Sonic 2* is the better film because it chose not to do everything.
+*Sonic 3* takes a different approach. Why tell one story when we can tell two? Sonic and Shadow both get their own, independent hero's journeys.
+
+At first glance, this seems like it could be a good idea, but the film's structure simply cannot handle the two competing stories. The scene list is an absolute mess. Sonic's and Shadow's stories are told completely out of order and out of sync, so we jump back and forth across hero's journey stages without rhyme or reason, with some scenes functioning as totally different stages for each hedgehog.
+
+This may have worked as a series, but in a tight 110 minute runtime there simply isn't enough room for both stories to breathe. This becomes especially problematic as each story reaches their respective climax. Sonic's darkest moments are crammed into Act 2 Scenes 8-10; his story is then simply dropped in favor of Shadow's flashback and Ivo's realization. By the time we get back to Sonic's perspective, he snaps out of his grief in a couple of quick scenes. It's like when those awful Netflix superhero shows end a season on a major cliffhanger which is resolved in the first 5 minutes of the next season!
+
+Shadow's story is told almost entirely through flashback. Present-day Shadow has hardly any depth beyond being Sonic's brooding dark mirror. We have to rely entirely on Shadow's memories to supply all of the emotional weight for his sudden flip to the light side. This may have worked if both stories were told more fully, or if their narratives were better synced up, but as it stands, Shadow plays a dark mirror that is riddled with cracks. In *Sonic 2*, we didn't need the parallels between Knuckles's and Sonic's childhood trauma explicitly played back for us. I don't think we needed Maria's parallels to Tom spoonfed to us, either.
+
+To make matters worse, Eggman gets a *third* hero's journey! Eggman-centric scenes, including Act 1 Scenes 8-10, Act 2 Scenes 2-5, 8, and 12, and Act 3 Scenes 4-6, take up a full third of the film. He starts the film as a depressed and broken failed villain. Then he spends time bonding with Gerald, creating another family arc competing with Sonic-Tom and Shadow-Maria. Then he realizes that, big surprise, Gerald is evil, before finally heroically sacrificing himself. Worse still, instead of simply telling that story, the film chooses to sink massive amounts of screentime into ridiculous scenes like the dance, the "quality day" montage, and the CGI mantis scene. These scenes don't help to drive the story forward or develop the characters or their relationships. They're pure indulgence.
+
+Ironically, *Sonic 2*'s moral lesson applies to the films as much as it does to the character. True power is in refusing to use power. Just as Sonic chooses to surrender the Master Emerald at the end of *Sonic 2*, the film itself shows remarkable restraint. *Sonic 3*, on the other hand, seems unwilling to give up an ounce of power. *Sonic 3* has to have everything, and the result is less than the sum of its parts. *Sonic 3*'s kitchen-sink approach leaves us with a jumbled mess of loosely connected moments without any cohesion or emotional weight. Surely a more focused, more restrained script would have produced a better movie. Imagine if Gerald hadn't been present to undercut Eggman's role as an antagonist, or if the film had cut the lengthy flashbacks in favor of developing Shadow's relationships in the present. They could even have told the entirety of *Sonic 3* from Shadow's point of view. He is, after all, a fan favorite, and the film released during the Year of Shadow. Does Sonic really go through anything in this sequel to a sequel that he hasn't already? This could have been Shadow's movie!
 
 ## Keeping Promises and Following Through
 
@@ -219,6 +187,8 @@ TK OUTLINE
    - This is a choice, not a continuity slip. The writers had a character with years of goodwill and spent it on gags.
    - Closing beat: TK. Possibly mirror the Wade complaint in the Knuckles section below, since both are cases of side characters the audience loves getting left behind.
 
+As a stalwart Stone stan, I cannot let this stand.
+
 ### The Blatant Disrespect to the Knuckles Miniseries
 
 *Knuckles* wasn't a perfect show. It had a lot of flaws. But it was fun as hell. The rock opera episode was *chef's kiss*.
@@ -231,42 +201,29 @@ The disrespect.
 
 ## In-Jokes
 
-TK OUTLINE
+An effective in-joke 1. is funny even if you're not in on it, 2. fits *this* iteration of the character/world, 3. is economical in its use of screentime, and 4. serves the narrative or is small enough that it doesn't interfere with it.
 
-**Thesis:** Not all fanservice is equal. A good in-joke (1) works even if you don't get the reference, (2) fits the character as this version has written them, (3) gets screen time in proportion to its weight, and (4) either does a job in the story or is small enough that it doesn't have to. The Knuckles miniseries passes this test. *Sonic 3* mostly fails it. This is a concrete case of the "fanservice over substance" claim from the intro.
-
-- Maybe state the four criteria here, then check each subsection against them. Don't turn it into a scorecard; a sentence per criterion is plenty.
-- Order the subsections from success to failure, as they already are, so the section moves from charming to desperate.
+The Sonic film writers know how to tell good in-jokes, but *Sonic 3*'s were mostly bad. The illustrate the contrast, let's take a look at a couple of good examples from *Knuckles* and contrast them with a couple of bad examples from *Sonic 3*.
 
 ### Knuckles Loves Grapes
 
-TK OUTLINE
-
-- **Origin:** an early game manual. Fans then made it a core part of Knuckles' character.
-- **In the films:** in the miniseries he claims to "only eat grapes." TK: note any other appearances in the films, if there are some.
-- **Why it works:** it's tiny, it costs no screen time, and it's funny on its own. Someone who has never played a *Sonic* game hears a weird, specific food habit and laughs. A fan gets an extra wink.
-- Use this as the model the rest of the section is measured against.
+Knuckles loves grapes. What began as a random character detail in an old Sega game manual rapidly became a core part of Knuckles's character. In the miniseries, Knuckles claims only to eat grapes (and Cool Ranch Doritos), going so far as to ask where to grapes are when he sits down to the Whipple family's lavish Shabbat dinner. The joke works because its small, it costs practically no screentime, and it's funny whether you know about the old game manuals or not. Knuckles is a pretty quirky character, and his single-mindedness toward being a warrior and his single-mindedness toward grapes compliment each other well.
 
 ### The Flames of Disaster
 
-TK OUTLINE
+*Sonic 06* is the most hated game in the history of the Sonic franchise. Its strange Final Fantasy-esque setting was jarring, and Sonic has a bizarre romance with a human character. In the end, the entire plot is retconned to never have happened via timey wimey stuff. If the weird plot and setting weren't enough, the game was plagued with bugs. For some reason, Sega cut Sonic Team in half to work on *06* and *Secret Rings*, and then released *06* literally unfinished so it would be out in time for the holidays.
 
-- **Origin:** *Sonic '06*, the most maligned game in the series. TK: one line on Iblis and why '06 is a punchline, for readers who don't know.
-- **What the miniseries did:** it retconned '06. The fire monster becomes something Knuckles fought in his past (shown in the rock opera episode) to unlock the Flames of Disaster. In the finale he uses the power, and his knuckles catch fire.
-- **Why it works:** the setup comes in the rock opera episode and the payoff comes in the finale. It reclaims something fans are embarrassed by and turns it into something cool. You don't need to know '06 to enjoy it, and knowing it makes it better.
-- **Why it's here:** the Flames never appear in *Sonic 3*. That isn't the complaint. They're here as proof that these writers know how to do fanservice well, and in *Sonic 3* they chose not to. Frame it that way up front so readers don't expect a "where were the Flames?" grievance.
+In *Sonic 06*, the Flames of Disaster is a weird fire monster who is also the physical manifestation of the raw power of the sun god Solaris and who is manipulated by Mephiles the Dark, who is the physical manifestation of the cunning of the sun god Solaris (If you're thinking, "This makes no sense," I warned you it was Final Fantasy-esque). In *Knuckles*, we get an incredible rock opera episode which tells Knuckles's backstory in one of the best 20 minutes in television history. Iblis (the fire monster) appears as a big practical effects puppet, and Knuckles defeats him to gain a new power called the Flames of Disaster. At the end of the series, Knuckles uses the Flames of Disaster to defeat the big bad and save the day. It's really cool.
+
+The joke works because it's cool and emotionally satisfying whether you know anything about *Sonic 06* or not. If you do know *06* it's extra cool, since it takes the fandom's trauma and embarrassment over *06* and turns it into some really incredible television.
 
 ### Knuckles is Afraid of Ghosts
 
-TK OUTLINE
+In *Sonic Adventure 2*, Knuckles has a level where he fights ghosts while searching for a piece of the Master Emerald. He also happens to be somewhat afraid of them. It sort of comes out of nowhere, but they were still trying to figure his character out. I recently met Scott Dreier, who voiced Knuckles in *SA2* and *Heroes*, and he takes credit for making Knuckles not scream every line at the top of his lungs like he did in *SA1*, since a loner who lives an almost monk-like existence guarding the Master Emerald wouldn't be so constantly explosive.
 
-- **Origin:** the *Sonic Adventure* games.
-- **In *Sonic 3*:** Knuckles is suddenly afraid of ghosts as the team enters the abandoned GUN facility (2.2).
-- **Why it doesn't work:**
-  - This Knuckles has never been written as afraid of anything. He's a warrior whose comedy comes from being literal and earnest. The fear comes out of nowhere.
-  - It runs too long. A brief wink turns into a bit.
-  - It fails the non-fan test. Unlike the grapes, if you don't know the reference, it just looks like the character is acting strangely.
-- Contrast with the grapes in one line: both are small character quirks from the games, but only one of them fits the character the films have built.
+In *Sonic 3*, Knuckles is afraid of ghosts, and we get a flashback of him being terrified watching *Casper*.
+
+Why is this iteration of Knuckles afraid of ghosts? Knuckles doesn't afraid of anything. He's 100% muscle and the greatest warrior in the universe. The joke is only kind of funny if you played *SA2*, it carries no emotional or narrative weight, and it takes significantly more screentime than it deserves.
 
 ### The Chao Garden
 
@@ -291,9 +248,13 @@ On a personal note, I was not Carrey's biggest fan before *Sonic 1*, but cannot 
 
 Both *Sonic 2* and *Sonic 3* have long dance scenes. In *Sonic 2*, the dance scene occurs in some sort of Russian pub at which Sonic and Tails stop on their quest to find the Master Macguffin. In *Sonic 3*, the dance scene occurs as the Robotniks are en route to the secret key to the not-Space-Colony-ARK underneath a highly-secure GUN facility for some reason(?). Admittedly, both plots are somewhat contrived, but that's not what this section is about.
 
-Why does the dance scene in *Sonic 2* work, but the one in *Sonic 3* doesn't?
+First, I have to get something out of my system before I explode. When the Russian dancer in *Sonic 2* rips his shirt off only to reveal a chest tattoo of himself in the same pose, I laughed so hard I nearly got kicked out of the theater. This is possibly the funniest thing I have ever seen on screen in my life. I know this is purely subjective, but this masterful comedy is, to me, almost enough to justify the scene on its own, while the Eggman dance didn't get so much of a chuckle from me.
 
-TK The dance scene comparison is one of your most promising TK sections. The short answer — which you may already have in mind — is that the Siberian tavern scene in Sonic 2 is driven by character need (Tails must overcome his fear; Sonic must model courage) and resolves a story problem, while the Robotnik montage in Sonic 3 exists purely to fill screen time and, perversely, defuses the dramatic tension right before the heist. That structural contrast would make for a very tight paragraph.
+![A picture of Champ with his arms spread out to his sides. On his chest is a tattoo of himself in that same pose.](champ.png)
+
+But the real reason the Siberian tavern works is that it serves a real narrative function. This is the first time Sonic and Tails truly begin to bond. So far, our heroes have been thrust from frying to pan to fire with little choice but to push on. Now they have an opportunity to rest and slow down. We see a terrified Tails struggling to overcome challenges with his sometimes-unreliable gadgets, and we see Sonic model courage for him and show him how to navigate even the most brutal of dance battles with his head held high and a smile on his face.
+
+In contrast, *Sonic 3*'s dance scene serves to narrative function, does not develop the characters or their relationships, and actually prematurely defuses narrative tension right before the heist. To quote the Always Sunny Podcast, cut that cut that cut that.
 
 ### CGI Cybernetic Insect Augmentations?
 
