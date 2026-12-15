@@ -95,7 +95,7 @@ While *Sonic 2* succeeded with powerful emotional beats via a disciplined and so
 
 #### Dragon Balls
 
-*Sonic* and *Dragon Ball* are frequently compared, with good reason. In *Dragon Ball*, there are seven magical Dragon Balls which, when brought together, summon the mystical Eternal Dragon Shenron who is capable of granting and wish; once the wish is made, the Dragon disappears and the Dragon Balls are scattered across the earth and must be gathered again. Also, Goku has a super form in which his hair turns yellow and his power level skyrockets.
+*Sonic* and *Dragon Ball* are frequently compared, with good reason. In *Dragon Ball*, there are seven magical Dragon Balls which, when brought together, summon the mystical Eternal Dragon Shenron who is capable of granting any wish; once the wish is made, the Dragon disappears and the Dragon Balls are scattered across the earth and must be gathered again. Also, Goku has a super form in which his hair turns yellow and his power level skyrockets.
 
 In *Sonic*, at least in the games, there are seven Chaos Emeralds which, when brought together, gives Sonic access to a super form in which his hair turns yellow, his power level skyrockets, and he gains the power of flight. When he leaves this form, the Chaos Emeralds are scattered across the earth and must be gathered again.
 
@@ -153,7 +153,7 @@ The villain is arguably the second most important character in a film. The first
 
 ### The Inexcusable Degradation of Stone
 
-In *Sonic 1*, Stoone is the loyal lieutenant. His deep affection for his boss is evident in the repeated latte gag; he loves Ivo even though Ivo is too out of touch with human emotion to recognize or appreciate it.
+In *Sonic 1*, Stone is the loyal lieutenant. His deep affection for his boss is evident in the repeated latte gag; he loves Ivo even though Ivo is too out of touch with human emotion to recognize or appreciate it.
 
 In *Sonic 2*, we see Stone running a coffee shop practicing making Robotnik latte art. Upon Ivo's return, he reveals that he never lost faith, and had built a secret evil lair into the coffee shop, the password to which is Ivo's latte order. His devotion may be funny, but the film never downplays his sincerity. It's silly, but it's touching.
 
@@ -214,6 +214,8 @@ Instead of being clever, funny, or cute, it comes off as the writers desperately
 This section is likely to be divisive if the reviews on RottenTomatoes are any indication of public opinion, but Jim Carrey's performance in *Sonic 3* does the film a serious disservice, especially when compared to his performance in the previous film. Rather than contributing to the plot in any meaningful way, or at least being funny, many of Carrey's scenes in *Sonic 3* are senseless. This is a huge disappointment after his tremendous showing in the previous films.
 
 On a personal note, I was not Carrey's biggest fan before *Sonic 1*, but cannot imagine anybody else fitting the role so well. He was never going to be a video-game-accurate portrayal, since Eggman is such a cartoonish character, but the choice to make him an eccentric, antisocial genius coupled perfectly with Carrey's physical comedy and facial exaggerations. This was adaptation in its highest form: abandoning what could never work in the new medium while telling a complete and satisfying story which captures the tone and spirit of the original. This is what made Carrey's bizarre role in *Sonic 3* so tragic.
+
+For whatever reason, Jim Carrey takes up an enormous amount of screentime doing stupid, pointless gags in classic Jim Carrey fashion, taking what should have been a really good movie about super-powered hedgehogs and turning it into the worst Ace Ventura ripoff ever made. I cannot overstate my disdain for Jim Carrey and what he did to this script.
 
 ### Dancing
 
