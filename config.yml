@@ -58,7 +58,7 @@ params:
   profileMode:
     enabled: true # needs to be explicitly set
     title: "Hi there \U0001F44B"
-    subtitle: "I'm Evelyn. I do humanities by day, and dabble in open source by night. Currently seeking GLAM work in Michigan."
+    subtitle: "Freelance tech stuff. MLIS Archival student. Background in humanities and anthropology."
     imageUrl: "/avatar.png"
     imageWidth: 120
     imageHeight: 120
@@ -72,6 +72,8 @@ params:
         url: "https://github.com/evelynrp/resume/blob/main/resume.pdf"
       - name: tetrataenite
         url: "https://tetrataenite.evelynpark.com/"
+      - name: "LaTeX Bosworth Toller"
+        url: "https://github.com/evelynrp/bosworth-toller-latex"
 
   # home-info mode
   homeInfoParams:
